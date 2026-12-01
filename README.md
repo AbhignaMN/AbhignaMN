@@ -2,7 +2,7 @@
 
 # Abhigna M N
 
-**Software engineer who builds AI-powered systems and secures them.**
+**I build applications, and I secure them.**
 
 Final-year CSE student · Bengaluru · Graduating 2027
 
@@ -47,6 +47,23 @@ Detects, tracks and classifies vehicles at Indian signals, then gives an operato
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [Cyber-Security-Labs](https://github.com/AbhignaMN/Cyber-Security-Labs)
+**Hands-on application security and VAPT practice, on authorised targets only.**
+
+Lab write-ups from my own Kali Linux setup, OWASP Juice Shop, scanme.nmap.org and TryHackMe, each with steps, impact and fixes.
+
+- **Juice Shop pentest write-up with 6 findings:** SQL injection, IDOR, JWT data exposure, weak password with no rate limiting, client-side validation bypass and DOM XSS
+- **Nmap:** scan types, service and version detection, NSE scripts
+- **Burp Suite:** Proxy, Intercept, Repeater, Decoder and Intruder, with notes and screenshots
+- **Metasploit:** TryHackMe exploitation rooms, in progress
+
+`Kali Linux` `Burp Suite` `Nmap` `Metasploit` `OWASP Top 10` `Docker`
+
+</td>
+</tr>
 </table>
 
 ## More projects
@@ -73,7 +90,7 @@ Detects, tracks and classifies vehicles at Indian signals, then gives an operato
 | **Languages** | Python · Java · JavaScript · SQL · C |
 | **Backend & APIs** | FastAPI · Spring Boot · Node.js · Express · REST APIs · PostgreSQL · MySQL · MongoDB |
 | **AI** | LLM agents · RAG · hybrid search · prompt engineering · evals · computer vision |
-| **Security** | OWASP · JWT · BCrypt · RBAC · Nmap · Metasploit · vulnerability assessment |
+| **Security** | OWASP Top 10 · Burp Suite · Nmap · Metasploit · Kali Linux · vulnerability assessment and reporting · JWT · BCrypt · RBAC |
 | **Frontend** | React · Next.js · Tailwind CSS |
 | **Delivery** | Docker · Git · GitHub Actions · Postman · Linux |
 | **Fundamentals** | Data structures & algorithms · OOP · DBMS · Operating systems · Computer networks |
